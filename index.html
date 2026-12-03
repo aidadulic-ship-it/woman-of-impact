@@ -132,6 +132,146 @@ body{background:#fff}.campus-rail{position:fixed;inset:0 auto 0 0;width:var(--ca
  .catalogue-chapter figure img{height:128px}
  .chapter-heading strong{font-size:24px}
 }
+:root {
+  --violet-ink:#171329;
+  --violet-muted:#504861;
+  --wine:#681a45;
+  --iris:#5130a1;
+  --ice:#f2effc;
+  --tint:#faf8ff;
+  --hairline:#ddd5ec;
+}
+.campus-main {color:var(--violet-ink)}
+.campus-rail {border-color:var(--hairline)}
+.campus-rail .campus-brand {color:var(--violet-ink)}
+.campus-rail .campus-mark {
+  color:white;background:var(--wine);border-color:var(--wine);border-radius:50%;
+}
+.campus-rail nav {margin-top:42px}
+.campus-rail nav button {color:var(--violet-muted);border-radius:5px}
+.campus-rail .campus-icon {color:var(--iris)}
+.campus-rail nav button:hover,.campus-rail nav button[aria-current=page] {
+  background:var(--ice);color:var(--iris);
+}
+.campus-rail nav button[aria-current=page]::before {background:var(--iris)}
+.campus-top {border-color:var(--hairline)}
+.campus-top-inner {min-height:65px}
+.campus-top .campus-crumb,#campus-crumb {color:var(--wine)}
+.campus-main .world-intro {
+  position:relative;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);
+  border:0;border-radius:4px;overflow:hidden;background:var(--ice);
+  margin:clamp(20px,4vw,48px) 0 24px;
+}
+.campus-main .world-intro::before {
+  background-size:cover;background-position:92% center;
+  background-color:#e5e0f6;min-height:0;
+}
+.campus-main .world-intro-copy {
+  padding:clamp(24px,4.2vw,62px) clamp(23px,3.8vw,56px) 0;
+}
+.campus-main .world-intro h1 {
+  font:500 clamp(37px,4.8vw,72px)/1.01 Georgia,serif;
+  letter-spacing:-.061em;color:var(--wine);text-wrap:balance;margin:0 0 20px;
+}
+.campus-main .world-intro .overline {color:var(--iris);margin-bottom:20px}
+.campus-main .world-intro p {color:var(--violet-ink);max-width:39ch}
+.campus-next {
+  padding:18px clamp(23px,3.8vw,56px) clamp(26px,3.8vw,54px);
+  border-radius:0;
+}
+.campus-next h2 {font-size:clamp(19px,2.1vw,25px);color:var(--violet-ink)}
+.home-choices button {
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  min-height:48px;padding:10px 14px;border:1px solid #aa99cc;
+  background:white;color:var(--violet-ink);border-radius:4px;
+}
+.home-choices button::after {content:'↗';flex:none;color:var(--iris)}
+.home-choices button:hover,.home-choices button[aria-pressed=true] {
+  background:var(--iris);border-color:var(--iris);color:white;
+}
+.home-choices button:hover::after,.home-choices button[aria-pressed=true]::after {color:white}
+.home-response {border-color:var(--iris);background:var(--tint)}
+.home-response mark {background:#e5dbfb;color:var(--violet-ink)}
+.home-response textarea {border-color:#aa99cc}
+#catalogue-title,#presence-title,.sheet-head #lesson-title {
+  color:var(--wine);
+  font-family:Georgia,serif;font-weight:500;letter-spacing:-.058em;
+  text-wrap:balance;
+}
+#catalogue-title,#presence-title {font-size:clamp(43px,6.1vw,89px);line-height:1.04}
+.catalogue-context {color:var(--violet-muted)}
+#academy-search {border-color:#aa99cc}
+.catalogue-group {border-color:var(--hairline);padding:clamp(15px,2.4vw,30px) 0}
+.catalogue-chapter summary {
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  background:var(--tint);gap:clamp(16px,4vw,58px);border-radius:4px;overflow:hidden;
+}
+.catalogue-chapter figure {align-self:stretch;background:var(--ice);overflow:hidden}
+.catalogue-chapter figure img {mix-blend-mode:normal;background:transparent;height:clamp(180px,26vw,345px)}
+.chapter-heading {gap:12px;padding:24px clamp(16px,3.2vw,42px) 24px 0}
+.chapter-heading strong {font:500 clamp(30px,4.2vw,60px)/1 Georgia,serif;color:var(--wine);letter-spacing:-.05em}
+.catalogue-chapter .chapter-heading .chapter-count {
+  display:flex;align-items:center;justify-content:space-between;
+  color:var(--iris);border-top:1px solid var(--hairline);padding-top:10px;
+}
+.chapter-count::after {
+  display:grid;place-items:center;width:34px;height:34px;
+  flex:none;border-radius:50%;background:#e9e1fb;font-size:1.25rem;
+}
+.catalogue-chapter[open] .chapter-count::after {background:var(--iris);color:white}
+.catalogue-chapter>ul {margin:8px 0 0;padding-left:clamp(0px,3vw,42px)}
+.catalogue-list .catalogue-row button:hover {background:var(--tint)}
+.model-entry,.sheet {border-color:var(--hairline);border-radius:4px}
+.sheet-head {background:var(--tint);border-color:var(--hairline)}
+.model-entry h2 {font-family:Georgia,serif;font-weight:500;font-size:clamp(29px,4vw,48px);letter-spacing:-.04em}
+#model-directory>summary {color:var(--iris)}
+.guide blockquote,.model-entry blockquote {background:var(--ice);border-inline-start-color:var(--iris)}
+.campus-rail button:focus-visible,
+.campus-main button:focus-visible,
+.campus-main summary:focus-visible,
+.campus-main input:focus-visible,
+.campus-main textarea:focus-visible {outline-color:var(--iris)}
+@media(min-width:861px){
+  .catalogue-group:nth-child(even) .catalogue-chapter figure {grid-column:2;grid-row:1}
+  .catalogue-group:nth-child(even) .chapter-heading {
+    grid-column:1;grid-row:1;padding:24px 0 24px clamp(16px,3.2vw,42px);
+  }
+}
+@media(max-width:680px){
+  .campus-rail nav {margin-top:18px}
+  .campus-main .world-intro {grid-template-columns:minmax(0,1fr)}
+  .campus-main .world-intro::before {
+    grid-area:1/1/2/2;aspect-ratio:16/8;min-height:0;
+    background-position:80% 47%;
+  }
+  .campus-main .world-intro-copy {grid-row:2}
+  .campus-next {grid-row:3}
+  .campus-main .world-intro h1 {font-size:clamp(32px,8.5vw,47px)}
+  .campus-main .world-intro .overline {margin-bottom:13px}
+  .catalogue-chapter summary {grid-template-columns:minmax(94px,.77fr) minmax(0,1fr);gap:12px}
+  .catalogue-chapter figure img {height:100%;min-height:143px;max-height:200px}
+  .chapter-heading {gap:7px;padding:13px 10px 13px 0}
+  .chapter-heading strong {font-size:clamp(22px,6.35vw,35px)}
+  .catalogue-chapter .chapter-heading span {font-size:.89rem}
+}
+@media(prefers-reduced-motion:no-preference){
+  .home-choices button,.campus-rail nav button {transition:background-color .18s ease,color .18s ease}
+  .catalogue-chapter figure img {transition:transform .28s ease}
+  .catalogue-chapter summary:hover figure img {transform:scale(1.035)}
+}
+
+@media(min-width:681px){
+  .campus-main .world-intro {
+    background:linear-gradient(90deg,var(--ice) 52%,white 52%);
+  }
+  .campus-main .world-intro::before {
+    align-self:center;height:auto;aspect-ratio:1 / 1.03;
+    background-size:cover;background-position:right center;
+  }
+}
+.campus-main h1[tabindex="-1"]:focus,.campus-main h2[tabindex="-1"]:focus {
+  outline:0;box-shadow:-3px 0 0 var(--iris);padding-left:9px;
+}
 </style></head>
 <body><a class="campus-skip" id="campus-skip" href="#studio-title">Zum Inhalt springen</a><aside class="campus-rail" id="campus-rail"><button id="studio-home" class="campus-brand" type="button"><span class="campus-mark" aria-hidden="true">W</span><span>WOMEN OF IMPACT<br>ACADEMY</span></button><nav id="campus-nav" aria-label="Academy">
 <button id="nav-home" type="button"><span class="campus-icon" aria-hidden="true">◉</span><span></span></button>
