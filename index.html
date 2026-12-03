@@ -272,6 +272,127 @@ body{background:#fff}.campus-rail{position:fixed;inset:0 auto 0 0;width:var(--ca
 .campus-main h1[tabindex="-1"]:focus,.campus-main h2[tabindex="-1"]:focus {
   outline:0;box-shadow:-3px 0 0 var(--iris);padding-left:9px;
 }
+:root {
+  --ink:#171717;
+  --muted:#505050;
+  --canvas:#fff;
+  --paper:#f5f5f4;
+  --rule:#dbdbd8;
+  --coral:#d43d31;
+  --coral-ink:#ac2b22;
+  --coral-light:#ff998b;
+  --coral-wash:#fcece9;
+  --violet-ink:var(--ink);
+  --violet-muted:var(--muted);
+  --wine:var(--ink);
+  --iris:var(--coral-ink);
+  --ice:var(--paper);
+  --tint:#fafafa;
+  --hairline:var(--rule);
+  --gold:var(--ink);
+}
+body,.campus-main,.campus-rail {background:var(--canvas);color:var(--ink)}
+.campus-rail .campus-mark {
+  color:white;background:var(--ink);border-color:var(--ink);border-radius:0;
+}
+.campus-rail .campus-brand,.campus-rail .campus-icon,
+.campus-rail nav button,.campus-rail nav button:hover,.campus-rail nav button[aria-current=page]{color:var(--ink)}
+.campus-rail nav button:hover,.campus-rail nav button[aria-current=page]{background:var(--paper)}
+.campus-rail nav button[aria-current=page]::before {background:var(--coral)}
+.campus-top-inner {min-height:64px}
+.campus-main .world-intro {
+  background:var(--ink);color:white;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+  border-radius:0;margin-top:clamp(20px,4vw,47px);
+}
+.campus-main .world-intro::before {
+  background-color:#262626;aspect-ratio:1 / 1;height:auto;
+  align-self:center;
+}
+.campus-main .world-intro .overline {color:#ebebeb}
+.campus-main .world-intro h1 {
+  color:white;letter-spacing:-.052em;
+  font-size:clamp(36px,4.35vw,69px);text-wrap:balance;
+}
+.campus-main .world-intro p {color:#ebebeb}
+.campus-main .world-intro .campus-next h2 {color:white}
+.campus-main .world-intro #pick-world {color:white;text-decoration-color:var(--coral-light)}
+.home-choices button {
+  background:#242424;color:#fff;border:1px solid #878787;border-radius:0;
+}
+.home-choices button::after {color:var(--coral-light)}
+.home-choices button:hover,.home-choices button[aria-pressed=true] {
+  background:var(--coral-ink);color:white;border-color:var(--coral-ink);
+}
+.campus-main .world-intro button:focus-visible {outline-color:var(--coral-light)}
+.home-response {
+  border-inline-start:4px solid var(--coral);background:var(--paper);border-radius:0;
+  max-width:none;
+}
+.home-response mark {background:var(--coral-wash);color:var(--coral-ink)}
+.home-response textarea,#academy-search,#model-search,.model-entry textarea {
+  border-color:#8c8c8c;border-radius:0;
+}
+.catalogue-group {border-color:var(--rule)}
+.catalogue-chapter summary {background:white;border-radius:0}
+.catalogue-chapter figure {background:#ededeb}
+.chapter-heading strong {color:var(--ink)}
+.chapter-question {font-weight:750;color:var(--ink)}
+.catalogue-chapter .chapter-heading .chapter-count {color:var(--ink)}
+.chapter-count::after {
+  border-radius:0;background:var(--ink);color:white;
+}
+.catalogue-chapter[open] .chapter-count::after,
+.catalogue-chapter summary:hover .chapter-count::after {background:var(--coral-ink);color:white}
+.catalogue-list .catalogue-row button strong,.model-entry h2,
+.campus-main .sheet h1,.campus-main .guide h2,.presence h2,.presence h3,
+.journey-body h3,.journey-body h4,.campus-main .academy-section h2 {color:var(--ink)}
+.campus-main .model-entry .analysis-profile {border-color:var(--rule)}
+.campus-main .guide blockquote,.campus-main .model-entry blockquote {
+  background:var(--paper);border-inline-start-color:var(--coral);
+}
+.campus-main .sheet-head {background:var(--paper)}
+.campus-main .cta,.campus-main .tool-action:hover,.campus-main .tabs button[aria-pressed=true],
+.campus-main .tabs button[aria-selected=true],.model-filters button[aria-pressed=true],
+.model-list button[aria-pressed=true] {
+  background:var(--coral-ink);color:#fff;border-color:var(--coral-ink);
+}
+.campus-main .cta:hover {background:#8f2019;color:#fff}
+.campus-main .tool-action,.model-filters button,.model-list button {border-color:#b3b3b0}
+.campus-main .tool-action:not(:hover),.model-filters button:not([aria-pressed=true]),
+.model-list button:not([aria-pressed=true]),.campus-main .model-entry a {color:var(--ink)}
+.campus-main .model-entry a {text-decoration-color:var(--coral)}
+.campus-main .sheet,.campus-main .model-entry {border-radius:0}
+.campus-main h1[tabindex="-1"]:focus,.campus-main h2[tabindex="-1"]:focus,
+.campus-main button:focus-visible,.campus-main input:focus-visible,
+.campus-main textarea:focus-visible,.campus-main summary:focus-visible {
+  outline-color:var(--coral-ink);
+}
+@media(min-width:861px){
+  .campus-main .world-intro::before {margin-right:clamp(15px,2.4vw,34px)}
+}
+@media(max-width:680px){
+  .campus-main .world-intro {grid-template-columns:minmax(0,1fr)}
+  .campus-main .world-intro::before {aspect-ratio:16 / 8;}
+  .campus-main .world-intro h1 {font-size:clamp(33px,8.5vw,47px)}
+  .catalogue-chapter summary {background:white}
+}
+@media(prefers-reduced-motion:no-preference){
+  .home-response:not([hidden]) {animation:scene-in .23s ease-out}
+  @keyframes scene-in {
+    from {opacity:.45;transform:translateY(7px)}
+    to {opacity:1;transform:translateY(0)}
+  }
+}
+
+.campus-main .sheet-head .overline,.campus-main .guide h3,
+.campus-main .rail button,.campus-main .rail button strong {color:var(--ink)}
+.campus-main .tabs button:not([aria-pressed=true]):not([aria-selected=true]),
+.campus-main .back,.campus-main #lang,.campus-main #campus-menu {
+  border-color:#a6a6a4;color:var(--ink);
+}
+.campus-main .rail button[aria-current=true],.campus-main .rail button[aria-current=page] {
+  background:var(--paper);
+}
 </style></head>
 <body><a class="campus-skip" id="campus-skip" href="#studio-title">Zum Inhalt springen</a><aside class="campus-rail" id="campus-rail"><button id="studio-home" class="campus-brand" type="button"><span class="campus-mark" aria-hidden="true">W</span><span>WOMEN OF IMPACT<br>ACADEMY</span></button><nav id="campus-nav" aria-label="Academy">
 <button id="nav-home" type="button"><span class="campus-icon" aria-hidden="true">◉</span><span></span></button>
@@ -920,6 +1041,7 @@ function openFirst(id, index=0) {
   showMasterclass(id);
   openLesson(index);
 }
+const chapterQuestions={"de":["Wie bringe ich meinen Standpunkt auf den Punkt?","Wie sage ich Nein, ohne mich zu rechtfertigen?","Wie widerspreche ich, ohne das Gespräch zu verlieren?","Wie verhandle ich, wenn die Interessen auseinandergehen?","Wie mache ich meine Arbeit und Entscheidungen sichtbar?","Wie spreche ich ein schwieriges Thema öffentlich an?","Wie wirke ich präsent, auch wenn ich nervös bin?"],"en":["How do I make my point clearly?","How do I say no without overexplaining?","How do I disagree without losing the conversation?","How do I negotiate when interests differ?","How do I make my work and decisions visible?","How do I address a difficult topic in public?","How do I stay present even when I am nervous?"]};
 let expandedSubject='';
 renderCatalogue = () => {
   const t = academyCopy[lang.value];
@@ -947,6 +1069,7 @@ renderCatalogue = () => {
     const blurb=worldDescriptions[index][lang.value==='de'?1:2];
     const heading=append(opener,'span','');heading.className='chapter-heading';
     append(heading,'strong',name);append(heading,'span',blurb);
+    append(heading,'span',chapterQuestions[lang.value][index]).className='chapter-question';
     append(heading,'span',matches.length+' Masterclasses').className='chapter-count';
     const items=append(chapter,'ul','');
     for(const entry of matches){
