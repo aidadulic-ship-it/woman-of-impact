@@ -85,7 +85,7 @@ body{background:#fff}.campus-rail{position:fixed;inset:0 auto 0 0;width:var(--ca
 @media(max-width:680px){.model-browser{grid-template-columns:1fr;gap:10px}.model-list{max-height:225px}.model-entry{padding:17px}}
 #presence-layout:has(.model-entry){display:block}
 .analysis-profile{margin:21px 0;padding:16px 0;border-top:1px solid #e6dce2;border-bottom:1px solid #e6dce2}.analysis-context{color:#5d5060;font-size:.95rem}.analysis-selfcheck{margin:12px 0 16px}.analysis-selfcheck summary{font-weight:750;color:#681b40;cursor:pointer;min-height:44px;padding:8px 0}
-:root{--campus-aside:195px;--campus-navy:#331828}
+:root{--campus-aside:195px}
 .campus-main .world-intro{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:start;gap:0;min-height:0;padding:0;border:1px solid #e8dce2;background:white;border-radius:12px}
 .campus-main .world-intro::before{position:static;inset:auto;z-index:auto;grid-area:1/2/3/3;height:100%;min-height:315px;background-size:contain;background-position:center;background-color:#f5f0f3}
 .campus-main .world-intro::after{display:none}
@@ -117,7 +117,13 @@ body{background:#fff}.campus-rail{position:fixed;inset:0 auto 0 0;width:var(--ca
 #model-directory>summary{min-height:44px;padding:10px 0;color:#681b40;font-weight:750;cursor:pointer}
 #presence-layout{margin-top:16px}
 .sheet-head #lesson-title{font-size:clamp(33px,4vw,58px);line-height:1.08;overflow-wrap:anywhere}
-.campus-rail nav button[aria-current=page]{background:#553044}
+.campus-rail{background:#fff;color:#2d2030;border-right:1px solid #e8dfe8}
+.campus-rail .campus-brand,.campus-rail .campus-icon{color:#681b40}
+.campus-rail .campus-mark{border-color:#d6bdcd;color:#681b40}
+.campus-rail nav button{color:#40243a}
+.campus-rail nav button:hover,.campus-rail nav button[aria-current=page]{background:#f2eaf4;color:#681b40}
+.campus-rail nav button[aria-current=page]::before{background:#8f2d5b}
+.campus-rail button:focus-visible{outline-color:#8f2d5b}
 .campus-main h1[tabindex="-1"]:focus,.campus-main h2[tabindex="-1"]:focus{outline:2px solid #8f2d5b;outline-offset:3px}
 @media(max-width:680px){
  .campus-main .world-intro{grid-template-columns:minmax(0,1fr);margin-top:16px}
